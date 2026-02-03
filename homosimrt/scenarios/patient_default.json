@@ -1,0 +1,14 @@
+{
+  "age_years": 30.0,
+  "height_cm": 170.0,
+  "weight_kg": 70.0,
+  "sex": "unspecified",
+  "neuropathy_severity": 0.1,
+  "insulin_sensitivity": 1.0,
+  "baseline_hr_bpm": 70.0,
+  "baseline_map_mmhg": 90.0,
+  "baseline_rr_bpm": 12.0,
+  "baseline_t_core_c": 37.0,
+  "baseline_glucose_mgdl": 90.0
+}
+

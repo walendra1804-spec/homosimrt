@@ -1,0 +1,10 @@
+{
+  "events": [
+    { "t_s": 0.0, "action": "set_activity", "payload": { "mode": "rest", "intensity": 0.0 } },
+    { "t_s": 5.0, "action": "meal", "payload": { "carbs_g": 60.0 } },
+    { "t_s": 5.0, "action": "intake_water", "payload": { "ml": 350.0 } },
+    { "t_s": 300.0, "action": "set_activity", "payload": { "mode": "walk", "intensity": 0.35 } },
+    { "t_s": 600.0, "action": "set_activity", "payload": { "mode": "rest", "intensity": 0.0 } }
+  ]
+}
+

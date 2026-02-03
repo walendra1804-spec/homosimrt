@@ -1,0 +1,8 @@
+{
+  "events": [
+    { "t_s": 0.0, "action": "set_activity", "payload": { "mode": "walk", "intensity": 0.35 } },
+    { "t_s": 60.0, "action": "set_activity", "payload": { "mode": "walk", "intensity": 0.55 } },
+    { "t_s": 180.0, "action": "set_activity", "payload": { "mode": "rest", "intensity": 0.0 } }
+  ]
+}
+

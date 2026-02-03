@@ -1,0 +1,7 @@
+dearpygui>=1.10
+# Optional: enable a Taichi backend for heavier modules later.
+taichi>=1.6
+pyglet>=2.0
+# Optional (recommended for realistic glb models): Panda3D + glTF loader
+# panda3d>=1.10
+# panda3d-gltf>=1.2
